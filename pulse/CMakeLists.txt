@@ -1,9 +1,11 @@
-# Author: Jorge Echavarria
-# Build the independent pulse submission helper against a reviewed MQSS Client.
+# Author: Jorge Echavarria Build the independent pulse submission helper against
+# a reviewed MQSS Client.
 cmake_minimum_required(VERSION 3.25)
 project(MQSSPulseAdapter LANGUAGES CXX C)
 set(CMAKE_CXX_STANDARD 17)
-set(MQSS_CLIENT_SOURCE_DIR "" CACHE PATH "Pinned MQSS Client checkout")
+set(MQSS_CLIENT_SOURCE_DIR
+    ""
+    CACHE PATH "Pinned MQSS Client checkout")
 if(NOT EXISTS "${MQSS_CLIENT_SOURCE_DIR}/CMakeLists.txt")
   message(FATAL_ERROR "Specify MQSS_CLIENT_SOURCE_DIR")
 endif()
